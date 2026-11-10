@@ -1,0 +1,44 @@
+# INL2: Problem solving with unsupervised learning
+
+Written assignment, 1 point, file upload. No deadline set on the course page.
+Source: course page (verbatim, minus Canvas boilerplate).
+
+The assignment covers the assessment of understanding different aspects of applying and evaluating the performances of unsupervised machine learning algorithms.
+
+You are going to use the Market Segmentation data set in this assignment to develop unsupervised learning models to give recommendations like saving plans, loans, wealth management, etc., on target customer groups.
+
+## Data description
+
+In marketing, market segmentation is the process of dividing a broad consumer or business market, usually consisting of existing and potential customers, into subgroups of consumers based on some shared characteristics. The sample dataset summarizes the usage behaviour of about 9000 active credit cardholders during the last six months. The file is at a customer level with 18 behavioural variables.
+
+Dataset: `data/inl2-market-segmentation/` (see [`data/README.md`](../data/README.md)).
+
+## Your task
+
+1. Define how you can give recommendations like saving plans, loans, wealth management, etc., on target customer groups.
+1. Develop recommendation models using unsupervised learning algorithms.
+1. Evaluate the performances of the models.
+1. Submit your code and a report.
+
+Note: models for customer groups should be developed using clustering algorithms, i.e., **Hierarchical clustering and DBSCAN**. You can use k-means or others, but it is not required. Cluster data visualization can be done using **PCA and t-SNE**.
+
+## Instructions for the report
+
+- The report should be no more than **4 pages**.
+- Write briefly about your implementation approach that includes:
+  - the problem formulation;
+  - how you sample your training and test data sets;
+  - the values of the hyperparameters of each algorithm, and explain how and why you have chosen the values;
+  - which model selection method is used and why;
+  - which evaluation metrics are used for comparison, and why.
+- A summary of the results. Present your results using **tables and graphs**.
+- Discussion on the performances of the algorithms, e.g., the limitations of your approach, performance with respect to the chosen values of the hyperparameters, etc.
+
+## Deliverables
+
+The file name for both code and report should be `DVA263_INL2_Group_Id` (replace `Group_Id` with the real group id at submission). The notebook already carries this name.
+
+## Working files
+
+- [`DVA263_INL2_Group_Id.ipynb`](DVA263_INL2_Group_Id.ipynb): analysis notebook (currently hello world).
+- [`NOTES.md`](NOTES.md): decision log, one section per report section (see [`docs/workflow.md`](../docs/workflow.md)).

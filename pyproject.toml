@@ -1,0 +1,108 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "applied-ml-labs"
+version = "0.1.0"
+description = "DVA263 Applied Machine Learning: three graded assignments (INL1-INL3) sharing one environment."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "tensorflow>=2.21.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/applied_ml"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "mdformat>=1.0.0",
+    "mdformat-gfm>=1.0.0",
+    "mypy>=2.4.1",
+    "nbconvert>=7.17.2",
+    "nbstripout>=0.9.1",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.4",
+]
+
+# ---- Ruff: lint + format + imports + modernization, a single tool ----
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+extend-exclude = ["**/templates"]  # instructor templates stay pristine
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes (dead code, unused imports)
+    "I",        # isort (import sorting)
+    "N",        # pep8-naming
+    "UP",       # pyupgrade (modern syntax)
+    "B",        # bugbear (common bugs)
+    "SIM",      # simplify
+    "C90",      # cyclomatic complexity
+    "ARG",      # unused arguments
+    "RET",      # return consistency
+    "PTH",      # pathlib rather than os.path
+    "LOG",      # logging module best practices
+    "D",        # pydocstyle (docstring presence + format, see rules/common/documentation.md)
+    "TID",      # tidy-imports (bans relative imports)
+    "ANN",      # flake8-annotations (missing type hints, pairs with mypy --strict)
+    "T20",      # flake8-print (CLI entry point opts out with noqa)
+    "NPY",      # NumPy deprecations (rules/python/deep-learning.md)
+    "PD",       # pandas-vet
+    "PERF",     # perflint
+]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D", "ANN"]  # test names are descriptive (test_<behavior>_<condition>), no docstring/annotation required
+"__init__.py" = ["D104"]  # package docstring optional for thin __init__ files
+# Notebooks are exploration only; X / X_train is the ML naming convention (rules/python/deep-learning.md)
+"*.ipynb" = ["D", "ANN", "E402", "N803", "N806", "T20"]
+"src/**/models/*" = ["N803", "N806"]
+
+# ML/DL projects (see rules/python/deep-learning.md): also add "NPY", "PD",
+# "PERF" to `select` above, and relax the capital-letter naming rules where
+# X / X_train are the field's convention:
+# "src/**/models/*" = ["N803", "N806"]  # X, X_train: standard ML naming
+# "*.ipynb" = ["D", "ANN", "E402"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+# ---- Pytest ----
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --cov=src --cov-report=term-missing --cov-fail-under=80"
+# ML/DL projects: uncomment, and add `-m "not gpu and not slow"` to addopts.
+# markers = ["gpu: needs a CUDA device", "slow: long-running test"]
+
+# ---- Mypy (mandatory strict baseline, see rules/python/typing-strict.md) ----
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_return_any = true
+warn_unused_ignores = true
+warn_unused_configs = true
+ignore_missing_imports = true

@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+logs/*.jsonl
+!logs/.gitkeep
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.codegraph/
+*.egg-info/
+dist/
+build/
+.coverage
+htmlcov/
+
+# Datasets are never versioned (data/README.md documents how to fetch them).
+data/*
+!data/README.md
+
+# ML/DL artifacts (see rules/python/deep-learning.md)
+mlruns/
+wandb/
+lightning_logs/
+outputs/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Windows download metadata
+*:Zone.Identifier

@@ -36,9 +36,11 @@ In addition to these three algorithms, you can also develop models using other a
 
 ## Deliverables
 
-The file name for both code and report should be `DVA263_INL1_Group_Id` (replace `Group_Id` with the real group id at submission). The notebook already carries this name.
+The file name for both code and report should be `DVA263_INL1_Group_Id` (replace `Group_Id` with the real group id at submission). Group id is 1: `DVA263_INL1_1.ipynb` and `report/DVA263_INL1_1.pdf`.
 
 ## Working files
 
-- [`DVA263_INL1_Group_Id.ipynb`](DVA263_INL1_Group_Id.ipynb): analysis notebook (currently hello world).
+- [`DVA263_INL1_1.ipynb`](DVA263_INL1_1.ipynb): analysis notebook, self-contained (group id 1, final name).
+- [`report/`](report/): LaTeX report (`main.tex`, `figures/`, compiled PDF); build with `latex/compile.sh inl1`.
+- [`PLAN.md`](PLAN.md): one-page plan and step checklist.
 - [`NOTES.md`](NOTES.md): decision log, one section per report section (see [`docs/workflow.md`](../docs/workflow.md)).

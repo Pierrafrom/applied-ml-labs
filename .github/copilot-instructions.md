@@ -2,7 +2,7 @@
 
 ## Project summary
 
-Group coursework for DVA263 Applied Machine Learning: three assignments (INL1 supervised comparison on FIFA 18, INL2 clustering of credit card customers, INL3 neural networks and CNN on MNIST) in one repository. Each ends in code plus a max 4-page report.
+Solo coursework for DVA263 Applied Machine Learning: three assignments (INL1 supervised comparison on FIFA 18, INL2 clustering of credit card customers, INL3 neural networks and CNN on MNIST) in one repository. Each ends in code plus a max 4-page report.
 
 ## Tech stack
 
@@ -12,7 +12,7 @@ Group coursework for DVA263 Applied Machine Learning: three assignments (INL1 su
 
 ## Code conventions
 
-- Reusable logic lives in `src/applied_ml/`, not in notebooks; notebooks are exploration and narrative.
+- Plumbing lives in `src/applied_ml/`; modeling code is written by the author in the notebooks. Do not complete cells marked `TODO`.
 - All preprocessing goes inside a scikit-learn `Pipeline` so it is fitted on training folds only — because fitting a scaler or imputer on the full data leaks test information and invalidates reported metrics.
 - One `RANDOM_STATE` constant, passed to every splitter, model and sampler — results must be reproducible for the report.
 - Google-style docstrings in English on every public function; full type hints.
@@ -41,7 +41,7 @@ X_scaled = StandardScaler().fit_transform(X)  # fitted before the split
 
 ## Tests
 
-- pytest, names `test_<behavior>_<condition>`, 80%+ coverage on code in `src/`.
+- pytest, names `test_<behavior>_<condition>`, only for plumbing in `src/` (loading, cleaning, helpers); modeling code lives in notebooks and is not unit-tested.
 
 ## Security
 

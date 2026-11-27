@@ -1,6 +1,6 @@
 # applied-ml-labs
 
-Group assignments for **DVA263 Applied Machine Learning**: three graded written assignments sharing one Python environment.
+Assignments for **DVA263 Applied Machine Learning**: three graded written assignments sharing one Python environment.
 
 | Assignment   | Topic                                                      | Data                  | Folder                                                                       |
 | ------------ | ---------------------------------------------------------- | --------------------- | ---------------------------------------------------------------------------- |
@@ -24,6 +24,7 @@ Open a `*.ipynb` in VS Code or Jupyter and select the `.venv` kernel. Datasets: 
 
 - [`docs/workflow.md`](docs/workflow.md): working method, from experiments to the 4-page report.
 - [`docs/decisions/`](docs/decisions/): architecture decision records ([0001](docs/decisions/0001-repository-structure.md): repository structure).
-- [`CONTRIBUTING.md`](CONTRIBUTING.md): group workflow.
-- Each assignment folder: `README.md` (brief), `NOTES.md` (decision log).
+- [ADR 0003](docs/decisions/0003-lightweight-process-for-coursework.md): lightweight process for coursework.
+- [ADR 0002](docs/decisions/0002-latex-report-toolchain.md) and `latex/`: LaTeX report toolchain.
+- Each assignment folder: `README.md` (brief), `PLAN.md` (steps; INL1 for now), `NOTES.md` (decision log).
 - `resources/course/`: course PDF (shared reference).

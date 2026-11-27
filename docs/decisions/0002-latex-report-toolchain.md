@@ -1,0 +1,25 @@
+# 0002. LaTeX reports built with the shared cours-latex Docker image
+
+Date: 2026-11-10. Status: accepted.
+
+## Context
+
+Each assignment needs a report of at most 4 pages, delivered as PDF with a fixed file name. The global config already provides a LaTeX stack: a Docker image (`cours-latex:latest`, TeX Live full, LuaLaTeX, minted) and a French course-notes preamble.
+
+## Decision
+
+- Reports are LaTeX, in English, in `<assignment>/report/` (`main.tex`, `figures/`, compiled PDF, all committed).
+- One shared preamble `latex/dva-report.sty`, derived from the global `cours-preamble` (same fonts, palette, minted and link styles) but built on `scrartcl` with English babel, compact margins and no glossary or theorem boxes, which a 4-page report does not need.
+- `latex/compile.sh <inlN>` runs `latexmk` (LuaLaTeX, shell-escape) in the Docker image, names the PDF `DVA263_INLx_<GROUP_ID>.pdf` through `-jobname`, and fails above 4 pages.
+- The image is never built implicitly (several minutes, several GB). Build once with `docker build -t cours-latex:latest <claude-code-config>/docker/latex/`.
+
+## Alternatives rejected
+
+- Using `cours-preamble.sty` as is: French, book class, chapter headers; wrong fit for a 4-page English article.
+- Copying the preamble into each report folder: three drifting copies.
+- Overleaf or Word: the global config already standardizes on Dockerized LaTeX, and the repo keeps source, figures and PDF together.
+
+## Consequences
+
+- `dva-report.sty` can drift from the global preamble; re-sync deliberately if the global one changes.
+- Compilation needs Docker running and the image present.

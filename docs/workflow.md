@@ -2,7 +2,11 @@
 
 Each assignment is an **experiment-driven ML study**: the grade rests on justified choices and honest evaluation, not on a final accuracy number. The right working mode is therefore *notebook for the narrative, package for reusable code, decision log for the reasoning*. The report is assembled from the log, never reconstructed from memory.
 
-## The four artifacts per assignment
+## Process level: lightweight
+
+Coursework does not follow the global spec-driven and test-first defaults ([ADR 0003](decisions/0003-lightweight-process-for-coursework.md)): a one-page plan, a decision log, tests only for plumbing, inline `assert` sanity checks in notebooks. The notebooks are skeletons: cells still to write contain `TODO`; the reasoning goes in `NOTES.md`, the notebook keeps short conclusions.
+
+## The artifacts per assignment
 
 | Artifact                     | Role                                                     | Rule                                                                              |
 | ---------------------------- | -------------------------------------------------------- | --------------------------------------------------------------------------------- |
@@ -28,8 +32,19 @@ Each assignment is an **experiment-driven ML study**: the grade rests on justifi
 
 ## Report assembly (max 4 pages)
 
-The brief asks for the same outline every time: problem formulation, sampling, hyperparameters, model selection, metrics, results (tables and graphs), discussion. `NOTES.md` follows that outline, so writing the report is selecting and compressing, with the evidence already pointed to. Page budget guideline: approach 1.5 pages, results 1.5 pages, discussion 1 page. The report format and tool (LaTeX, Word, Overleaf) are not decided yet and the report is not stored in this repo.
+The brief asks for the same outline every time: problem formulation, sampling, hyperparameters, model selection, metrics, results (tables and graphs), discussion. `NOTES.md` follows that outline, so writing the report is selecting and compressing, with the evidence already pointed to. Page budget guideline: approach 1.5 pages, results 1.5 pages, discussion 1 page. The report is written in English in LaTeX, in `<assignment>/report/` (source, figures and compiled PDF are committed).
+
+### Compiling
+
+The shared preamble `latex/dva-report.sty` derives from the global `cours-latex` preamble; compilation runs in the `cours-latex:latest` Docker image (no local TeX Live), see [ADR 0002](decisions/0002-latex-report-toolchain.md).
+
+```bash
+latex/compile.sh inl1                   # -> inl1-*/report/DVA263_INL1_1.pdf (group id 1)
+GROUP_ID=2 latex/compile.sh inl1        # override the group id in the output name
+```
+
+The script fails with a warning when the PDF exceeds 4 pages.
 
 ## Submission
 
-The committed notebook has its outputs stripped (pre-commit `nbstripout`). For submission: restart the kernel, run all cells, and export the executed notebook under the required name `DVA263_INLx_<real group id>` (`uv run jupyter nbconvert --to notebook --execute --output <name> <notebook>`, plus HTML if useful) together with the report.
+The committed notebook has its outputs stripped (pre-commit `nbstripout`). For submission: restart the kernel, run all cells, and export the executed notebook under the required name `DVA263_INLx_<real group id>` (`uv run jupyter nbconvert --to notebook --execute --output <name> <notebook>`, plus HTML if useful) together with the report PDF.

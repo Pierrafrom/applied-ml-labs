@@ -42,4 +42,5 @@ The file name for both code and report should be `DVA263_INL3_Group_Id` (replace
 
 - [`DVA263_INL3_Group_Id.ipynb`](DVA263_INL3_Group_Id.ipynb): analysis notebook (currently hello world).
 - [`templates/`](templates/): the two instructor notebooks, untouched reference.
+- [`report/`](report/): LaTeX report (`main.tex`, `figures/`, compiled PDF); build with `latex/compile.sh inl3`.
 - [`NOTES.md`](NOTES.md): decision log, one section per report section (see [`docs/workflow.md`](../docs/workflow.md)).

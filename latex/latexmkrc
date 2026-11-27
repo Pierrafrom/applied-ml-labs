@@ -1,0 +1,5 @@
+# Shared latexmk config: LuaLaTeX + shell-escape (minted). Loaded with `-r`
+# by latex/compile.sh. Adapted from the global examples/latex.latexmkrc
+# without the glossaries recipe, which the reports do not use.
+$pdf_mode = 4; # lualatex
+$lualatex = 'lualatex -shell-escape -interaction=nonstopmode -synctex=1 %O %S';

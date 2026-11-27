@@ -1,0 +1,52 @@
+% dva-report.sty: shared preamble of the three DVA263 reports (max 4 pages, English).
+% Derived from the global cours-latex preamble (claude-code-config/examples/
+% latex-preamble.sty): same fonts, palette, minted and link styling. Dropped as
+% not useful in a 4-page report: French babel, scrbook chapter headers,
+% theorem boxes, glossaries. Needs LuaLaTeX and -shell-escape (minted), i.e.
+% the cours-latex Docker image, driven by latex/compile.sh.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{dva-report}[2026/11/10 DVA263 report preamble]
+
+\RequirePackage[english]{babel}
+\RequirePackage{microtype}
+
+\RequirePackage{fontspec}
+\setmainfont{Libertinus Serif}
+\setsansfont{Libertinus Sans}
+% Fira Code has no italic cut: pin ItalicFont to avoid a warning per minted comment.
+\setmonofont{Fira Code}[Scale=0.9, ItalicFont={Fira Code}]
+\RequirePackage{unicode-math}
+\setmathfont{Libertinus Math}
+
+\RequirePackage{xcolor}
+\definecolor{coursnavy}{HTML}{1B3A5C}
+\definecolor{coursgray}{HTML}{5B6470}
+\definecolor{coursaccent}{HTML}{9C4221}
+
+% Tight margins: the 4-page limit is the binding constraint.
+\RequirePackage[a4paper, margin=2cm, footskip=1cm]{geometry}
+\setkomafont{section}{\normalfont\sffamily\color{coursnavy}\large\bfseries}
+\setkomafont{subsection}{\normalfont\sffamily\color{coursnavy}\normalsize\bfseries}
+\RedeclareSectionCommand[beforeskip=1.2ex plus .3ex, afterskip=.6ex]{section}
+\RedeclareSectionCommand[beforeskip=.8ex plus .2ex, afterskip=.4ex]{subsection}
+
+% KOMA-native footer (fancyhdr is not designed for KOMA page styles).
+\RequirePackage{scrlayer-scrpage}
+\clearpairofpagestyles
+\cfoot{\pagemark}
+\setkomafont{pageheadfoot}{\normalfont\footnotesize\color{coursgray}}
+\pagestyle{scrheadings}
+
+\RequirePackage{mathtools}
+\RequirePackage{booktabs}
+\RequirePackage{graphicx}
+\graphicspath{{figures/}}
+\RequirePackage[font=small, labelfont={bf, color=coursnavy}]{caption}
+\RequirePackage{csquotes}
+
+\RequirePackage{minted}
+\setminted{fontsize=\footnotesize, breaklines, frame=lines, framesep=2mm, rulecolor=\color{coursgray}}
+
+\RequirePackage[colorlinks=true, linkcolor=coursnavy, citecolor=coursnavy, urlcolor=coursaccent]{hyperref}
+
+\endinput

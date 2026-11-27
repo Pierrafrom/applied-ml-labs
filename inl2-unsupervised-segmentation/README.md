@@ -41,4 +41,5 @@ The file name for both code and report should be `DVA263_INL2_Group_Id` (replace
 ## Working files
 
 - [`DVA263_INL2_Group_Id.ipynb`](DVA263_INL2_Group_Id.ipynb): analysis notebook (currently hello world).
+- [`report/`](report/): LaTeX report (`main.tex`, `figures/`, compiled PDF); build with `latex/compile.sh inl2`.
 - [`NOTES.md`](NOTES.md): decision log, one section per report section (see [`docs/workflow.md`](../docs/workflow.md)).

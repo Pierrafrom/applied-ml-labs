@@ -24,3 +24,7 @@ The three assignments are small, graded studies. The goal is learning the machin
 
 - Global rules (`rules/common/spec-driven-development.md`, systematic TDD, 80% coverage) do not apply here; the project `CLAUDE.md` says so.
 - A requirement that matters must be written in `PLAN.md` or `NOTES.md`; there are no requirement ids to trace.
+
+## Amendment (2026-11-27)
+
+For INL1 the "hands-on notebooks" decision was not followed: on the author's request, Claude completed the modeling cells of the notebook, wrote the conclusions, filled most of `NOTES.md` and drafted the report. The decisions were discussed and validated by the author (see `NOTES.md` and the commit history, which carries `Co-Authored-By` trailers). The report states the use of AI tools.

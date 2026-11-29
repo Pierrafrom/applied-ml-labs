@@ -20,6 +20,20 @@ uv run pytest                  # tests and coverage
 
 Open a `*.ipynb` in VS Code or Jupyter and select the `.venv` kernel. Datasets: see [`data/README.md`](data/README.md).
 
+## Reproduce INL1 (for the examiner)
+
+```bash
+git clone https://github.com/Pierrafrom/applied-ml-labs.git && cd applied-ml-labs
+uv sync
+unzip FIFA18_players_database.zip -d data/inl1-fifa18      # the course dataset, 4 CSV files
+uv run pytest                                                # data loading and scoring helpers
+uv run jupyter nbconvert --to notebook --execute --inplace \
+  inl1-supervised-comparison/DVA263_INL1_1.ipynb             # full run, about 30 min on 16 cores
+latex/compile.sh inl1                                        # report, needs the cours-latex Docker image
+```
+
+The notebook is self-contained: outside this repository it only needs the 4 CSV files in a `data/` folder next to it. Results, decisions and run log: [`inl1-supervised-comparison/NOTES.md`](inl1-supervised-comparison/NOTES.md).
+
 ## Documentation
 
 - [`docs/workflow.md`](docs/workflow.md): working method, from experiments to the 4-page report.

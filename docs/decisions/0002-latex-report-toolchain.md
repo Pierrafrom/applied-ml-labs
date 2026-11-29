@@ -22,4 +22,9 @@ Each assignment needs a report of at most 4 pages, delivered as PDF with a fixed
 ## Consequences
 
 - `dva-report.sty` can drift from the global preamble; re-sync deliberately if the global one changes.
+
+## Amendment (2026-11-27)
+
+The INL1 report switched to the IEEE conference template (`IEEEtran`, two columns), the most common convention for engineering course reports, at the author's choice. Under LuaLaTeX, IEEEtran asks for the Type 1 family `ptm`: `main.tex` maps every family it uses to TeX Gyre Termes (`NFSSFamily`, `\rmdefault`, `\@IEEESAVESTATEfontfamily`) and balances the last page with `balance`. `dva-report.sty` stays the default for the other reports.
+
 - Compilation needs Docker running and the image present.

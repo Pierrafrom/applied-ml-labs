@@ -41,6 +41,6 @@ The file name for both code and report should be `DVA263_INL1_Group_Id` (replace
 ## Working files
 
 - [`DVA263_INL1_1.ipynb`](DVA263_INL1_1.ipynb): analysis notebook, self-contained (group id 1, final name).
-- [`report/`](report/): LaTeX report (`main.tex`, `figures/`, compiled PDF); build with `latex/compile.sh inl1`.
+- [`report/`](report/): LaTeX report, IEEE conference layout (`main.tex`, `figures/`, compiled `DVA263_INL1_1.pdf`); build with `latex/compile.sh inl1`. French variant: `main_fr.tex`, `latex/compile.sh inl1 fr` (keep in sync with `main.tex`, the reference).
 - [`PLAN.md`](PLAN.md): one-page plan and step checklist.
 - [`NOTES.md`](NOTES.md): decision log, one section per report section (see [`docs/workflow.md`](../docs/workflow.md)).

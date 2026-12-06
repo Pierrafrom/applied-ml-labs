@@ -36,10 +36,11 @@ Note: models for customer groups should be developed using clustering algorithms
 
 ## Deliverables
 
-The file name for both code and report should be `DVA263_INL2_Group_Id` (replace `Group_Id` with the real group id at submission). The notebook already carries this name.
+The file name for both code and report should be `DVA263_INL2_Group_Id` (replace `Group_Id` with the real group id at submission). Group id is 1: `DVA263_INL2_1.ipynb` and `report/DVA263_INL2_1.pdf`.
 
 ## Working files
 
-- [`DVA263_INL2_Group_Id.ipynb`](DVA263_INL2_Group_Id.ipynb): analysis notebook (currently hello world).
+- [`DVA263_INL2_1.ipynb`](DVA263_INL2_1.ipynb): analysis notebook, self-contained (group id 1, final name).
+- [`PLAN.md`](PLAN.md): one-page plan and step checklist.
 - [`report/`](report/): LaTeX report (`main.tex`, `figures/`, compiled PDF); build with `latex/compile.sh inl2`.
 - [`NOTES.md`](NOTES.md): decision log, one section per report section (see [`docs/workflow.md`](../docs/workflow.md)).

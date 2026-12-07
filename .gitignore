@@ -57,3 +57,6 @@ _minted-*/
 
 # Submission copies (executed notebook with outputs + PDF): pre-commit nbstripout would strip them
 **/submission/
+
+# Personal course notes (derived from the course slides): kept local, not published
+resources/

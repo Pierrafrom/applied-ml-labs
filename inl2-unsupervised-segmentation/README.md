@@ -1,6 +1,6 @@
 # INL2: Problem solving with unsupervised learning
 
-Written assignment, 1 point, file upload. No deadline set on the course page.
+Written assignment, 1 credit, file upload. Deadline: Monday 2026-12-07, 11:59 (submitted).
 Source: course page (verbatim, minus Canvas boilerplate).
 
 The assignment covers the assessment of understanding different aspects of applying and evaluating the performances of unsupervised machine learning algorithms.
@@ -40,7 +40,8 @@ The file name for both code and report should be `DVA263_INL2_Group_Id` (replace
 
 ## Working files
 
-- [`DVA263_INL2_1.ipynb`](DVA263_INL2_1.ipynb): analysis notebook, self-contained (group id 1, final name).
+- [`DVA263_INL2_1.ipynb`](DVA263_INL2_1.ipynb): analysis notebook, self-contained (group id 1, final name), outputs stripped.
+- [`executed/DVA263_INL2_1.ipynb`](executed/DVA263_INL2_1.ipynb): the same notebook with its outputs, as submitted (a rerun reproduces them exactly).
 - How to rerun the code from a clone (the report itself cannot be rebuilt): see "Reproducibility" in the [root README](../README.md).
 - [`PLAN.md`](PLAN.md): one-page plan and step checklist.
 - [`report/`](report/): the final report PDFs, `DVA263_INL2_1.pdf` (English) and `DVA263_INL2_1_fr.pdf` (French), IEEE conference layout. The LaTeX sources and figures are local only (git-ignored); they build with `latex/compile.sh inl2` and `latex/compile.sh inl2 fr`.

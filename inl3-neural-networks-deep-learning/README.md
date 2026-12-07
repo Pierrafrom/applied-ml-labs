@@ -1,6 +1,6 @@
 # INL3: Neural networks and deep learning
 
-Written assignment, 2 points, file upload. Deadline: Monday 2026-12-21, 11:59 (course notes, Canvas is authoritative).
+Written assignment, 2 credits, file upload. Deadline: Monday 2026-12-21, 11:59 (course notes, Canvas is authoritative).
 Source: course page (verbatim, minus Canvas boilerplate).
 
 The assignment covers the assessment of understanding different aspects of applying and evaluating the performances of neural networks and deep learning algorithms.
@@ -43,5 +43,5 @@ The file name for both code and report should be `DVA263_INL3_Group_Id` (replace
 - [`DVA263_INL3_1_Neural_Networks.ipynb`](DVA263_INL3_1_Neural_Networks.ipynb) and [`DVA263_INL3_1_Deep_Learning_CNN.ipynb`](DVA263_INL3_1_Deep_Learning_CNN.ipynb): working copies of the two instructor templates (group id 1).
 - [`PLAN.md`](PLAN.md): one-page plan and step checklist.
 - [`templates/`](templates/): the two instructor notebooks, untouched reference.
-- [`report/`](report/): LaTeX report, IEEE conference layout (`main.tex`, `figures/`), local only (git-ignored, only the final PDFs are versioned); build with `latex/compile.sh inl3`.
+- `report/`: LaTeX report, IEEE conference layout (`main.tex`, `figures/`), local only (git-ignored, only the final PDFs are versioned); build with `latex/compile.sh inl3`.
 - [`NOTES.md`](NOTES.md): decision log, one section per report section (see [`docs/workflow.md`](../docs/workflow.md)).

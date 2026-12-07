@@ -1,6 +1,6 @@
 # INL1: Comparison of the performance of different supervised models
 
-Written assignment, 1.5 points, file upload. No deadline set on the course page.
+Written assignment, 1.5 credits, file upload. Deadline: Monday 2026-11-30, 11:59 (submitted).
 Source: course page (verbatim, minus Canvas boilerplate).
 
 The assignment covers the assessment of understanding different aspects of applying and evaluating the performances of supervised machine learning algorithms.
@@ -40,7 +40,8 @@ The file name for both code and report should be `DVA263_INL1_Group_Id` (replace
 
 ## Working files
 
-- [`DVA263_INL1_1.ipynb`](DVA263_INL1_1.ipynb): analysis notebook, self-contained (group id 1, final name).
+- [`DVA263_INL1_1.ipynb`](DVA263_INL1_1.ipynb): analysis notebook, self-contained (group id 1, final name), outputs stripped.
+- [`executed/DVA263_INL1_1.ipynb`](executed/DVA263_INL1_1.ipynb): the same notebook with its outputs, as submitted (a rerun reproduces them exactly).
 - [`report/`](report/): the final report PDFs, `DVA263_INL1_1.pdf` (English) and `DVA263_INL1_1_fr.pdf` (French), IEEE conference layout. The LaTeX sources and figures are local only (git-ignored); they build with `latex/compile.sh inl1` and `latex/compile.sh inl1 fr`.
 - How to rerun the code from a clone (the report itself cannot be rebuilt): see "Reproducibility" in the [root README](../README.md).
 - [`PLAN.md`](PLAN.md): one-page plan and step checklist.

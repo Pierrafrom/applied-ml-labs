@@ -36,3 +36,5 @@ repos:
     rev: 0.9.1  # placeholder — run `pre-commit autoupdate`
     hooks:
       - id: nbstripout
+        # executed/ holds the notebooks with their outputs, for readers who do not rerun them
+        exclude: "/executed/"

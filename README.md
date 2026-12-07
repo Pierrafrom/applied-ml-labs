@@ -2,11 +2,13 @@
 
 Assignments for **DVA263 Applied Machine Learning**: three graded written assignments sharing one Python environment.
 
-| Assignment   | Topic                                                      | Data                  | Folder                                                                       |
-| ------------ | ---------------------------------------------------------- | --------------------- | ---------------------------------------------------------------------------- |
-| INL1 (1.5 p) | Supervised models: Naive Bayes, Random Forest, SVM         | FIFA 18 players       | [`inl1-supervised-comparison/`](inl1-supervised-comparison/)                 |
-| INL2 (1 p)   | Unsupervised: hierarchical clustering, DBSCAN, PCA / t-SNE | Credit card customers | [`inl2-unsupervised-segmentation/`](inl2-unsupervised-segmentation/)         |
-| INL3 (2 p)   | Neural networks and CNN                                    | MNIST                 | [`inl3-neural-networks-deep-learning/`](inl3-neural-networks-deep-learning/) |
+| Assignment         | Topic                                                                                            | Notebook (with outputs)                                                                       | Report                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| INL1 (1.5 credits) | Supervised models on FIFA 18 players: Naive Bayes, Random Forest, SVM                            | [`executed/DVA263_INL1_1.ipynb`](inl1-supervised-comparison/executed/DVA263_INL1_1.ipynb)     | [EN](inl1-supervised-comparison/report/DVA263_INL1_1.pdf), [FR](inl1-supervised-comparison/report/DVA263_INL1_1_fr.pdf)         |
+| INL2 (1 credit)    | Unsupervised segmentation of credit-card customers: hierarchical clustering, DBSCAN, PCA / t-SNE | [`executed/DVA263_INL2_1.ipynb`](inl2-unsupervised-segmentation/executed/DVA263_INL2_1.ipynb) | [EN](inl2-unsupervised-segmentation/report/DVA263_INL2_1.pdf), [FR](inl2-unsupervised-segmentation/report/DVA263_INL2_1_fr.pdf) |
+| INL3 (2 credits)   | Neural networks and CNN on MNIST                                                                 | in progress                                                                                   | in progress                                                                                                                     |
+
+Each assignment folder holds the brief (`README.md`), the plan (`PLAN.md`), the decision log (`NOTES.md`), the notebook at its root (outputs stripped, the version that is edited and rerun) and, under `executed/`, the same notebook with its outputs, as submitted.
 
 ## Quickstart
 
@@ -14,7 +16,7 @@ Requires [uv](https://docs.astral.sh/uv/) (it installs Python 3.12 itself).
 
 ```bash
 uv sync                        # create .venv, install pinned dependencies
-uv run python -m applied_ml    # hello world for the three assignments
+uv run python -m applied_ml    # sanity check: the package imports and lists the three assignments
 uv run pytest                  # tests and coverage
 ```
 
@@ -42,7 +44,7 @@ uv run jupyter nbconvert --to notebook --execute --inplace \
   inl2-unsupervised-segmentation/DVA263_INL2_1.ipynb
 ```
 
-Each notebook is self-contained: outside this repository it only needs the CSV files in a `data/` folder next to it. Results, decisions and run log: `NOTES.md` of each assignment folder. INL3 is in progress.
+Each notebook is self-contained: outside this repository it only needs the CSV files in a `data/` folder next to it. To read the results without rerunning anything, open the copies in `executed/`, which hold the outputs of the submitted runs (a rerun reproduces them exactly). Results, decisions and run log: `NOTES.md` of each assignment folder. INL3 is in progress.
 
 ## Documentation
 
@@ -50,5 +52,4 @@ Each notebook is self-contained: outside this repository it only needs the CSV f
 - [`docs/decisions/`](docs/decisions/): architecture decision records ([0001](docs/decisions/0001-repository-structure.md): repository structure).
 - [ADR 0003](docs/decisions/0003-lightweight-process-for-coursework.md): lightweight process for coursework.
 - [ADR 0002](docs/decisions/0002-latex-report-toolchain.md) and `latex/`: LaTeX report toolchain.
-- Each assignment folder: `README.md` (brief), `PLAN.md` (steps; INL1 for now), `NOTES.md` (decision log).
-- `resources/course/`: course PDF (shared reference).
+- Each assignment folder: `README.md` (brief), `PLAN.md` (steps), `NOTES.md` (decision log).

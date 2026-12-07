@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 # Compile one assignment report with the shared cours-latex Docker image.
 #
+# Local tool: the report sources (report/main.tex, figures, tables) are git-ignored,
+# so this only works where they exist (the author's machine), not on a fresh clone.
+#
 # Usage:  latex/compile.sh <inl1|inl2|inl3> [variant]
 #         variant: optional suffix, compiles main_<variant>.tex to ..._<variant>.pdf
 # Env:    GROUP_ID  real group id used in the output name (default: 1)

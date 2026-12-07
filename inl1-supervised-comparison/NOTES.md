@@ -2,6 +2,8 @@
 
 Working log for the INL1 report (max 4 pages). Sections mirror the report outline required by the brief, so the report is assembled from this file. Fill each section **when the decision is made**, not at the end. The notebook's questions point here: write the reasoning in this file; the notebook keeps only short conclusions. Method: [`docs/workflow.md`](../docs/workflow.md). Steps: [`PLAN.md`](PLAN.md).
 
+Files cited below under `report/` (figures, `.tex` tables, CSV) are written by the notebook and are git-ignored: running the notebook regenerates them. Of the report only the final PDFs are versioned; its LaTeX source is not.
+
 ## 1. Problem formulation
 
 **Formulation.** Given the 29 outfield playing attributes (scale 1 to 99) of an outfield FIFA 18 player, predict the **set of positions** EA lists for him, among 14 positions (CAM, CB, CDM, CF, CM, LB, LM, LW, LWB, RB, RM, RW, RWB, ST). This is multi-label classification: one sample is one player, one label is one position (1 if listed, 0 otherwise), and the model outputs one score per position, turned into yes/no by a per-position threshold (section 4). Equivalently, a function from 29 numbers to a vector of 14 zeros and ones.

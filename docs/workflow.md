@@ -13,7 +13,7 @@ Coursework does not follow the global spec-driven and test-first defaults ([ADR 
 | `DVA263_INLx_Group_Id.ipynb` | Single narrative, cells ordered like the report sections | Runs top to bottom from a clean kernel; one `RANDOM_STATE` constant               |
 | `src/applied_ml/`            | Reusable code (loading, cleaning, plotting, evaluation)  | Moved out of the notebook as soon as it is used twice; tested in `tests/`         |
 | `NOTES.md`                   | Decision log, sections mirror the report outline         | Written when the decision is made: decision, why, alternatives rejected, evidence |
-| `figures/`                   | Final figures at report resolution                       | Created on first use; saved from code (`savefig`), never screenshots              |
+| `report/` (local)            | Report sources, figures and tables                       | Not versioned (git-ignored); only the final report PDFs are committed             |
 
 ## Loop for every experiment
 
@@ -32,9 +32,11 @@ Coursework does not follow the global spec-driven and test-first defaults ([ADR 
 
 ## Report assembly (max 4 pages)
 
-The brief asks for the same outline every time: problem formulation, sampling, hyperparameters, model selection, metrics, results (tables and graphs), discussion. `NOTES.md` follows that outline, so writing the report is selecting and compressing, with the evidence already pointed to. Page budget guideline: approach 1.5 pages, results 1.5 pages, discussion 1 page. The report is written in English in LaTeX, in `<assignment>/report/` (source, figures and compiled PDF are committed).
+The brief asks for the same outline every time: problem formulation, sampling, hyperparameters, model selection, metrics, results (tables and graphs), discussion. `NOTES.md` follows that outline, so writing the report is selecting and compressing, with the evidence already pointed to. Page budget guideline: approach 1.5 pages, results 1.5 pages, discussion 1 page. The report is written in English in LaTeX, in `<assignment>/report/` (the final PDF is committed; the source, figures and tables are git-ignored).
 
-### Compiling
+### Compiling (local only)
+
+The LaTeX sources are git-ignored: only the final PDFs are versioned, so the commands below work on the author's machine, not on a fresh clone (see [ADR 0002](decisions/0002-latex-report-toolchain.md), amendment of 2026-12-07). The code that produces every figure and table is in the notebooks and can be re-run from a clone.
 
 The shared preamble `latex/dva-report.sty` derives from the global `cours-latex` preamble; compilation runs in the `cours-latex:latest` Docker image (no local TeX Live), see [ADR 0002](decisions/0002-latex-report-toolchain.md).
 

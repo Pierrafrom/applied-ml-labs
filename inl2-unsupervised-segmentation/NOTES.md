@@ -2,6 +2,8 @@
 
 Working log for the INL2 report (max 4 pages). Sections mirror the report outline required by the brief, so the report is assembled from this file. Fill each section **when the decision is made**, not at the end. Method: [`docs/workflow.md`](../docs/workflow.md).
 
+Files cited below under `report/` (figures, `.tex` tables, CSV) are written by the notebook and are git-ignored: running the notebook regenerates them. Of the report only the final PDFs are versioned; its LaTeX source is not.
+
 ## 1. Problem formulation
 
 What is predicted/grouped, for whom, with which target/features, and why this question is interesting.

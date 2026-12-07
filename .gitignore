@@ -34,7 +34,14 @@ outputs/
 # Windows download metadata
 *:Zone.Identifier
 
-# LaTeX build artifacts (the final report PDF is committed; see latex/compile.sh)
+# Report folders: only the final report PDFs are tracked. LaTeX sources, figures,
+# exported tables and build artifacts stay local (keeps the repository code-only;
+# rebuild with latex/compile.sh).
+**/report/*
+!**/report/DVA263_INL*_1.pdf
+!**/report/DVA263_INL*_1_fr.pdf
+
+# LaTeX build artifacts elsewhere
 *.aux
 *.log
 *.out

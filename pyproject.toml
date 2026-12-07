@@ -73,6 +73,10 @@ ignore = []
 # Notebooks are exploration only; X / X_train is the ML naming convention (rules/python/deep-learning.md)
 "*.ipynb" = ["D", "ANN", "E402", "N803", "N806", "T20"]
 "src/**/models/*" = ["N803", "N806"]
+# TEMPORARY (INL3): the working copies still hold the instructor's task stubs
+# (long instruction lines, unused imports and undefined names inside unwritten
+# functions). Remove this line once the INL3 tasks are written.
+"inl3-*/DVA263_INL3_*.ipynb" = ["E501", "F401", "F821", "W291", "W293", "RET504"]
 
 # ML/DL projects (see rules/python/deep-learning.md): also add "NPY", "PD",
 # "PERF" to `select` above, and relax the capital-letter naming rules where

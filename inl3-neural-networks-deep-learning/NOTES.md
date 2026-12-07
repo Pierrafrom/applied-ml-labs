@@ -38,6 +38,8 @@ Normalization, flattening vs 2D input, any extraction/augmentation, and why per 
 
 **Evidence:** <!-- TODO: notebook cell / figure / run id -->
 
+**Observation (setup, 2026-12-07), to decide before implementing:** the template's `extract_edge_features` applies `scipy.ndimage.sobel` on `uint8` images, whose output is `uint8` too. On 2,000 training images, 15% of the pixels have a negative Sobel response, which the unsigned type cannot hold, and 23% of the pixels differ from the clipped float computation. Options: keep the template as is (the instructor's pipeline), convert to float before Sobel, or use the gradient magnitude of both axes.
+
 ## 4. Architectures and hyperparameters
 
 Neural network and CNN: layers, units/filters, activations, optimizer, learning rate, batch size, epochs, regularization; how and why chosen.

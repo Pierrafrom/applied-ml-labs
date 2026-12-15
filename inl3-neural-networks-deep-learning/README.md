@@ -42,7 +42,7 @@ Decided 2026-12-14 and checked against the Canvas assignment page the same day (
 
 - [`DVA263_INL3_1_Neural_Networks.ipynb`](DVA263_INL3_1_Neural_Networks.ipynb) and [`DVA263_INL3_1_Deep_Learning_CNN.ipynb`](DVA263_INL3_1_Deep_Learning_CNN.ipynb): the two instructor templates, completed (group id 1), outputs stripped. Run the ANN notebook first: the CNN notebook's final comparison reads its test results.
 - [`executed/`](executed/): the same two notebooks with their outputs (run R3 of `NOTES.md`).
-- [`report/DVA263_INL3_1.pdf`](report/DVA263_INL3_1.pdf): the report.
+- [`report/DVA263_INL3_1.pdf`](report/DVA263_INL3_1.pdf): the report; [`report/DVA263_INL3_1_fr.pdf`](report/DVA263_INL3_1_fr.pdf): the same in French.
 - [`PLAN.md`](PLAN.md): one-page plan and step checklist.
 - [`templates/`](templates/): the two instructor notebooks, untouched reference.
 - `report/`: LaTeX report, IEEE conference layout (`main.tex`, `figures/`, `results/` written by the notebooks), local only (git-ignored, only the final PDF is versioned); build with `latex/compile.sh inl3`.

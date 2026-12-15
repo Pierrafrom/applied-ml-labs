@@ -1,6 +1,6 @@
 # INL3: Neural networks and deep learning
 
-Written assignment, 2 credits, file upload. Deadline: Monday 2026-12-21, 11:59 (course notes, Canvas is authoritative).
+Written assignment, 2 credits, file upload. Deadline: Monday 2026-12-21, 11:59 (confirmed on Canvas).
 Source: course page (verbatim, minus Canvas boilerplate).
 
 The assignment covers the assessment of understanding different aspects of applying and evaluating the performances of neural networks and deep learning algorithms.
@@ -36,12 +36,14 @@ You have to solve the image classification problem in the given Jupyter Notebook
 
 The file name for both code and report should be `DVA263_INL3_Group_Id` (replace `Group_Id` with the real group id at submission).
 
-[NEEDS CLARIFICATION] The template provides two notebooks (neural network and CNN) and the brief says to solve the exercise in them. Current assumption: both are completed and submitted, named `DVA263_INL3_1_Neural_Networks.ipynb` and `DVA263_INL3_1_Deep_Learning_CNN.ipynb`, with one report `DVA263_INL3_1.pdf`. Decide whether to submit these two or one combined `DVA263_INL3_1.ipynb`; check the Canvas page before the deadline.
+Decided 2026-12-14 and checked against the Canvas assignment page the same day (single file upload, any file type, no rubric; the Canvas template zip is byte-identical to `templates/`): both template notebooks are completed and submitted, `DVA263_INL3_1_Neural_Networks.ipynb` and `DVA263_INL3_1_Deep_Learning_CNN.ipynb`, with one report `DVA263_INL3_1.pdf`, in one zip.
 
 ## Working files
 
-- [`DVA263_INL3_1_Neural_Networks.ipynb`](DVA263_INL3_1_Neural_Networks.ipynb) and [`DVA263_INL3_1_Deep_Learning_CNN.ipynb`](DVA263_INL3_1_Deep_Learning_CNN.ipynb): working copies of the two instructor templates (group id 1).
+- [`DVA263_INL3_1_Neural_Networks.ipynb`](DVA263_INL3_1_Neural_Networks.ipynb) and [`DVA263_INL3_1_Deep_Learning_CNN.ipynb`](DVA263_INL3_1_Deep_Learning_CNN.ipynb): the two instructor templates, completed (group id 1), outputs stripped. Run the ANN notebook first: the CNN notebook's final comparison reads its test results.
+- [`executed/`](executed/): the same two notebooks with their outputs (run R3 of `NOTES.md`).
+- [`report/DVA263_INL3_1.pdf`](report/DVA263_INL3_1.pdf): the report.
 - [`PLAN.md`](PLAN.md): one-page plan and step checklist.
 - [`templates/`](templates/): the two instructor notebooks, untouched reference.
-- `report/`: LaTeX report, IEEE conference layout (`main.tex`, `figures/`), local only (git-ignored, only the final PDFs are versioned); build with `latex/compile.sh inl3`.
+- `report/`: LaTeX report, IEEE conference layout (`main.tex`, `figures/`, `results/` written by the notebooks), local only (git-ignored, only the final PDF is versioned); build with `latex/compile.sh inl3`.
 - [`NOTES.md`](NOTES.md): decision log, one section per report section (see [`docs/workflow.md`](../docs/workflow.md)).

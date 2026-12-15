@@ -44,7 +44,7 @@ uv run jupyter nbconvert --to notebook --execute --inplace \
   inl2-unsupervised-segmentation/DVA263_INL2_1.ipynb
 
 # INL3 (MNIST): run the ANN notebook first (the CNN one reads its test results),
-# about 30 and 20 min on an otherwise idle 16-thread CPU; MNIST is downloaded by Keras
+# about 15 min each on an otherwise idle 16-thread CPU; MNIST is downloaded by Keras
 uv run jupyter nbconvert --to notebook --execute --inplace \
   inl3-neural-networks-deep-learning/DVA263_INL3_1_Neural_Networks.ipynb
 uv run jupyter nbconvert --to notebook --execute --inplace \

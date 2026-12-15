@@ -21,7 +21,7 @@ Lightweight plan (see [ADR 0003](../docs/decisions/0003-lightweight-process-for-
 - [x] 4. Each notebook saves its results (grid table, test metrics, per-digit F1, times, per-epoch curves) to `report/results/` (git-ignored) for the report tables
 - [x] 5. Figures: training curves of the selected models, confusion matrices, grid summary, a few misclassified digits
 - [x] 6. Replace the instructor's long instruction strings by short task comments, then remove the temporary lint exemption in `pyproject.toml`
-- [ ] 7. `NOTES.md` complete, report written (IEEE layout, 4 pages max, AI-use section matching who wrote what), executed copies in `executed/`, submission zip
+- [x] 7. `NOTES.md` complete, report written (IEEE layout, 4 pages max, AI-use section matching who wrote what), executed copies in `executed/`, submission zip
 
 ## Decisions to respect
 

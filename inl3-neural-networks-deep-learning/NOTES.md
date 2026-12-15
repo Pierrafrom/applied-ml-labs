@@ -108,6 +108,10 @@ Limitations, sensitivity to hyperparameters, surprises, what we would do next.
 - **Learned features win.** The CNN halves the error of the best MLP with about the same number of parameters; the first-layer maps look like oriented edge detectors, learned jointly with intensity.
 - **Hyperparameter sensitivity is small inside the course's ranges.** About one point of spread for the MLP, 0.3 point for the CNN, close to the validation noise; regularization (dropout) matters more than depth or learning rate, the learning rate mainly changes the number of epochs; the L2 runs all reached the 50-epoch cap, so their rank is a lower bound.
 - **Limitations:** one seed and one validation split (no confidence interval per setting); small grids; no data augmentation; timings depend on the CPU; MNIST is nearly solved, so differences between good models are a few dozen test images.
+- **Generalization gap.** Every model fits its 54,000 images at 99.8% or more; the gap to the test set is 3.0 points for the edge MLP, 1.4 for the pixel MLP, 0.7 for the CNN (`comparison.csv`, `train_accuracy`).
+- **Confusions** (`mlp_sobel_confusion.pdf`, `cnn_confusion.pdf`): edge MLP 320 test errors, mostly 4 read as 9 (21), 5 as 3 (18), 3 and 8 swapped (13 + 13); CNN 80 errors, largest cell 2 read as 7 (9).
+- **Mean effect of each value** (means over the other settings, `mlp_grid.csv`, `cnn_grid.csv`): MLP none / dropout / L2 96.35 / 97.03 / 96.72% validation; depth +0.1 point for 2.4 times the parameters; CNN dropout 0.25 / 0.5 99.02 / 98.85%; the learning rate moves accuracy by 0.02 to 0.1 point but the CNN stops after 14.5 epochs at 1e-3 against 27.5 at 3e-4.
+- **Where the CNN's parameters sit:** 204,928 of 225,034 (91%) in the dense layer after the flatten; a third convolution block or global average pooling would cut far more than fewer filters.
 - **Next:** several seeds per setting, augmentation (small shifts and rotations) for the CNN, batch normalization.
 
 ## Run log
